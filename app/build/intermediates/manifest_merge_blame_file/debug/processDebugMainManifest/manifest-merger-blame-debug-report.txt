@@ -1,0 +1,295 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.flashcardck"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="36" />
+10
+11    <uses-permission android:name="android.permission.INTERNET" />
+11-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:5:5-67
+11-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:5:22-64
+12
+13    <permission
+13-->[androidx.core:core:1.16.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\2a28f9fe7553e0069360a2ae9cfff29e\transformed\core-1.16.0\AndroidManifest.xml:22:5-24:47
+14        android:name="com.example.flashcardck.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.16.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\2a28f9fe7553e0069360a2ae9cfff29e\transformed\core-1.16.0\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.16.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\2a28f9fe7553e0069360a2ae9cfff29e\transformed\core-1.16.0\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.example.flashcardck.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.16.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\2a28f9fe7553e0069360a2ae9cfff29e\transformed\core-1.16.0\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.16.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\2a28f9fe7553e0069360a2ae9cfff29e\transformed\core-1.16.0\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:7:5-78:19
+20        android:allowBackup="true"
+20-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:8:9-35
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.16.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\2a28f9fe7553e0069360a2ae9cfff29e\transformed\core-1.16.0\AndroidManifest.xml:28:18-86
+22        android:dataExtractionRules="@xml/data_extraction_rules"
+22-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:9:9-65
+23        android:debuggable="true"
+24        android:extractNativeLibs="false"
+25        android:fullBackupContent="@xml/backup_rules"
+25-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:10:9-54
+26        android:icon="@mipmap/ic_launcher"
+26-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:11:9-43
+27        android:label="@string/app_name"
+27-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:12:9-41
+28        android:roundIcon="@mipmap/ic_launcher_round"
+28-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:13:9-54
+29        android:supportsRtl="true"
+29-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:14:9-35
+30        android:testOnly="true"
+31        android:theme="@style/Theme.FlashcardCK"
+31-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:16:9-49
+32        android:usesCleartextTraffic="true" >
+32-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:15:9-44
+33
+34        <!-- LAUNCHER ACTIVITY (CHỈ ĐƯỢC 1 CÁI) -->
+35        <activity
+35-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:19:9-26:20
+36            android:name="com.example.flashcardck.MainActivity"
+36-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:20:13-41
+37            android:exported="true" >
+37-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:21:13-36
+38            <intent-filter>
+38-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:22:13-25:29
+39                <action android:name="android.intent.action.MAIN" />
+39-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:23:17-69
+39-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:23:25-66
+40
+41                <category android:name="android.intent.category.LAUNCHER" />
+41-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:24:17-77
+41-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:24:27-74
+42            </intent-filter>
+43        </activity>
+44
+45        <!-- AUTH -->
+46        <activity
+46-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:29:9-76
+47            android:name="com.example.flashcardck.LoginActivity"
+47-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:29:19-48
+48            android:exported="false" />
+48-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:29:49-73
+49        <activity
+49-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:30:9-79
+50            android:name="com.example.flashcardck.RegisterActivity"
+50-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:30:19-51
+51            android:exported="false" />
+51-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:30:52-76
+52
+53        <!-- HOME -->
+54        <activity
+54-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:33:9-75
+55            android:name="com.example.flashcardck.HomeActivity"
+55-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:33:19-47
+56            android:exported="false" />
+56-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:33:48-72
+57        <activity
+57-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:34:9-78
+58            android:name="com.example.flashcardck.ProfileActivity"
+58-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:34:19-50
+59            android:exported="false" />
+59-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:34:51-75
+60
+61        <!-- STUDY -->
+62        <activity
+62-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:37:9-76
+63            android:name="com.example.flashcardck.StudyActivity"
+63-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:37:19-48
+64            android:exported="false" />
+64-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:37:49-73
+65        <activity
+65-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:38:9-80
+66            android:name="com.example.flashcardck.TermsListActivity"
+66-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:38:19-52
+67            android:exported="false" />
+67-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:38:53-77
+68        <activity
+68-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:39:9-80
+69            android:name="com.example.flashcardck.FlashcardActivity"
+69-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:39:19-52
+70            android:exported="false" />
+70-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:39:53-77
+71        <activity
+71-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:40:9-75
+72            android:name="com.example.flashcardck.TestActivity"
+72-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:40:19-47
+73            android:exported="false" />
+73-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:40:48-72
+74        <activity
+74-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:41:9-77
+75            android:name="com.example.flashcardck.ListenActivity"
+75-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:41:19-49
+76            android:exported="false" />
+76-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:41:50-74
+77        <activity
+77-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:42:9-75
+78            android:name="com.example.flashcardck.ReadActivity"
+78-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:42:19-47
+79            android:exported="false" />
+79-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:42:48-72
+80        <activity
+80-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:43:9-76
+81            android:name="com.example.flashcardck.WriteActivity"
+81-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:43:19-48
+82            android:exported="false" />
+82-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:43:49-73
+83
+84        <!-- GRAMMAR -->
+85        <activity
+85-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:46:9-78
+86            android:name="com.example.flashcardck.GrammarActivity"
+86-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:46:19-50
+87            android:exported="false" />
+87-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:46:51-75
+88        <activity
+88-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:47:9-84
+89            android:name="com.example.flashcardck.GrammarDetailActivity"
+89-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:47:19-56
+90            android:exported="false" />
+90-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:47:57-81
+91
+92        <!-- LIBRARY -->
+93        <activity
+93-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:50:9-78
+94            android:name="com.example.flashcardck.LibraryActivity"
+94-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:50:19-50
+95            android:exported="false" />
+95-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:50:51-75
+96        <activity
+96-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:51:9-88
+97            android:name="com.example.flashcardck.FlashcardsLibraryActivity"
+97-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:51:19-60
+98            android:exported="false" />
+98-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:51:61-85
+99
+100        <!-- NOTIFICATION / FOLDER -->
+101        <activity
+101-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:54:9-84
+102            android:name="com.example.flashcardck.NotificationsActivity"
+102-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:54:19-56
+103            android:exported="false" />
+103-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:54:57-81
+104        <activity
+104-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:55:9-78
+105            android:name="com.example.flashcardck.FoldersActivity"
+105-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:55:19-50
+106            android:exported="false" />
+106-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:55:51-75
+107        <activity
+107-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:56:9-80
+108            android:name="com.example.flashcardck.NewFolderActivity"
+108-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:56:19-52
+109            android:exported="false" />
+109-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:56:53-77
+110
+111        <!-- SOLUTIONS -->
+112        <activity
+112-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:59:9-80
+113            android:name="com.example.flashcardck.SolutionsActivity"
+113-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:59:19-52
+114            android:exported="false" />
+114-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:59:53-77
+115
+116        <!-- CREATE -->
+117        <activity
+117-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:62:9-80
+118            android:name="com.example.flashcardck.CreateSetActivity"
+118-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:62:19-52
+119            android:exported="false" />
+119-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:62:53-77
+120
+121        <!-- ====== PHẦN BẠN MUỐN THÊM VÀO ====== -->
+122
+123        <activity
+123-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:66:9-68:40
+124            android:name="com.example.flashcardck.TopicsActivity"
+124-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:67:13-43
+125            android:exported="false" />
+125-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:68:13-37
+126        <activity
+126-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:70:9-72:40
+127            android:name="com.example.flashcardck.ListeningActivity"
+127-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:71:13-46
+128            android:exported="false" />
+128-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:72:13-37
+129        <activity
+129-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:74:9-76:40
+130            android:name="com.example.flashcardck.ExamActivity"
+130-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:75:13-41
+131            android:exported="false" />
+131-->D:\AndroidStudioProjects\FlashcardCK\app\src\main\AndroidManifest.xml:76:13-37
+132
+133        <provider
+133-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\f58f9c39c8f68c88716f9462b09325ca\transformed\emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+134            android:name="androidx.startup.InitializationProvider"
+134-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\f58f9c39c8f68c88716f9462b09325ca\transformed\emoji2-1.3.0\AndroidManifest.xml:25:13-67
+135            android:authorities="com.example.flashcardck.androidx-startup"
+135-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\f58f9c39c8f68c88716f9462b09325ca\transformed\emoji2-1.3.0\AndroidManifest.xml:26:13-68
+136            android:exported="false" >
+136-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\f58f9c39c8f68c88716f9462b09325ca\transformed\emoji2-1.3.0\AndroidManifest.xml:27:13-37
+137            <meta-data
+137-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\f58f9c39c8f68c88716f9462b09325ca\transformed\emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+138                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+138-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\f58f9c39c8f68c88716f9462b09325ca\transformed\emoji2-1.3.0\AndroidManifest.xml:30:17-75
+139                android:value="androidx.startup" />
+139-->[androidx.emoji2:emoji2:1.3.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\f58f9c39c8f68c88716f9462b09325ca\transformed\emoji2-1.3.0\AndroidManifest.xml:31:17-49
+140            <meta-data
+140-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\LENOVO\.gradle\caches\8.13\transforms\b2d7c4f050ed5b6e9de969a844ca4ccd\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+141                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+141-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\LENOVO\.gradle\caches\8.13\transforms\b2d7c4f050ed5b6e9de969a844ca4ccd\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+142                android:value="androidx.startup" />
+142-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\LENOVO\.gradle\caches\8.13\transforms\b2d7c4f050ed5b6e9de969a844ca4ccd\transformed\lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+143            <meta-data
+143-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:29:13-31:52
+144                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+144-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:30:17-85
+145                android:value="androidx.startup" />
+145-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:31:17-49
+146        </provider>
+147
+148        <receiver
+148-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:34:9-52:20
+149            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+149-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:35:13-76
+150            android:directBootAware="false"
+150-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:36:13-44
+151            android:enabled="true"
+151-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:37:13-35
+152            android:exported="true"
+152-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:38:13-36
+153            android:permission="android.permission.DUMP" >
+153-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:39:13-57
+154            <intent-filter>
+154-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:40:13-42:29
+155                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+155-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:17-91
+155-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:41:25-88
+156            </intent-filter>
+157            <intent-filter>
+157-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:43:13-45:29
+158                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+158-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:17-85
+158-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:44:25-82
+159            </intent-filter>
+160            <intent-filter>
+160-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:46:13-48:29
+161                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+161-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:17-88
+161-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:47:25-85
+162            </intent-filter>
+163            <intent-filter>
+163-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:49:13-51:29
+164                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+164-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:17-95
+164-->[androidx.profileinstaller:profileinstaller:1.4.0] C:\Users\LENOVO\.gradle\caches\8.13\transforms\fdad34dda70f3c6ce757ca1d4d603da8\transformed\profileinstaller-1.4.0\AndroidManifest.xml:50:25-92
+165            </intent-filter>
+166        </receiver>
+167    </application>
+168
+169</manifest>
